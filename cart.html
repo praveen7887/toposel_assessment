@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Your Cart | SHOP.CO</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header>
+        <div class="inner nav">
+          <div class="logo">SHOP.CO</div>
+          <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="category.html">Categories</a>
+            <a href="product.html">Featured</a>
+          </nav>
+          <label class="search">
+            <span>🔍</span>
+            <input type="search" placeholder="Search for products..." />
+          </label>
+          <div class="utility">
+            <a href="#">👤</a>
+            <a href="cart.html">🛒</a>
+          </div>
+        </div>
+      </header>
+
+      <main class="inner">
+        <section class="cart">
+          <div class="cart-items">
+            <div class="section-header" style="margin-bottom: 0">
+              <h2>Your Cart</h2>
+              <a class="link" href="category.html">Continue Shopping</a>
+            </div>
+            <article class="cart-row">
+              <img src="https://images.pexels.com/photos/6311643/pexels-photo-6311643.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Graphic Tee" />
+              <div>
+                <strong>One Life Graphic Tee</strong>
+                <p style="color: var(--gray); margin: 6px 0">
+                  Size: L • Color: Earth Green
+                </p>
+                <div class="quantity">
+                  <span>-</span>
+                  <span>01</span>
+                  <span>+</span>
+                </div>
+              </div>
+              <div class="price">$120</div>
+            </article>
+
+            <article class="cart-row">
+              <img src="https://images.pexels.com/photos/7679468/pexels-photo-7679468.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Sweater" />
+              <div>
+                <strong>Rust Knit Sweater</strong>
+                <p style="color: var(--gray); margin: 6px 0">
+                  Size: M • Color: Burnt Orange
+                </p>
+                <div class="quantity">
+                  <span>-</span>
+                  <span>02</span>
+                  <span>+</span>
+                </div>
+              </div>
+              <div class="price">$250</div>
+            </article>
+          </div>
+
+          <aside class="cart-summary">
+            <h3>Order Summary</h3>
+            <div class="summary-line">
+              <span>Subtotal</span>
+              <span>$370</span>
+            </div>
+            <div class="summary-line">
+              <span>Discount</span>
+              <span>- $45</span>
+            </div>
+            <div class="summary-line">
+              <span>Delivery</span>
+              <span>$12</span>
+            </div>
+            <div class="coupon">
+              <input type="text" placeholder="Coupon code" />
+              <button>Apply</button>
+            </div>
+            <div class="summary-line total">
+              <span>Total</span>
+              <span>$337</span>
+            </div>
+            <button class="btn-primary">Proceed to Checkout</button>
+            <p style="color: var(--gray); font-size: 0.85rem; margin-top: 12px">
+              By placing your order you agree to SHOP.CO’s Terms of Service.
+            </p>
+          </aside>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
+

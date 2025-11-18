@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Casual Collection | SHOP.CO</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header>
+        <div class="inner nav">
+          <div class="logo">SHOP.CO</div>
+          <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="category.html" class="active">Categories</a>
+            <a href="product.html">Featured</a>
+          </nav>
+          <label class="search">
+            <span>🔍</span>
+            <input type="search" placeholder="Search for products..." />
+          </label>
+          <div class="utility">
+            <a href="#">👤</a>
+            <a href="cart.html">🛒</a>
+          </div>
+        </div>
+      </header>
+
+      <main class="inner">
+        <section class="filters-layout">
+          <aside class="filter-panel">
+            <div class="filter">
+              <h4>Category</h4>
+              <label><input type="checkbox" checked /> Casual</label>
+              <label><input type="checkbox" /> Formal</label>
+              <label><input type="checkbox" /> Party</label>
+              <label><input type="checkbox" /> Gym</label>
+            </div>
+            <div class="filter">
+              <h4>Price Range</h4>
+              <label>
+                <input type="range" min="50" max="400" value="180" />
+              </label>
+              <div class="chip">$80 - $180</div>
+            </div>
+            <div class="filter">
+              <h4>Colors</h4>
+              <div class="color-swatches">
+                <span class="dot" style="background: #222"></span>
+                <span class="dot" style="background: #f4a261"></span>
+                <span class="dot" style="background: #264653"></span>
+                <span class="dot" style="background: #e76f51"></span>
+                <span class="dot" style="background: #2a9d8f"></span>
+              </div>
+            </div>
+            <div class="filter">
+              <h4>Size</h4>
+              <div class="size-options">
+                <span class="size">XS</span>
+                <span class="size active">S</span>
+                <span class="size">M</span>
+                <span class="size">L</span>
+                <span class="size">XL</span>
+              </div>
+            </div>
+            <div class="filter">
+              <h4>Dress Style</h4>
+              <label><input type="checkbox" checked /> Classic</label>
+              <label><input type="checkbox" /> Modern</label>
+              <label><input type="checkbox" /> Bohemian</label>
+            </div>
+          </aside>
+
+          <section>
+            <div class="category-header">
+              <div>
+                <p class="chip">Category</p>
+                <h2>Casual Collection</h2>
+                <p style="color: var(--gray)">
+                  Versatile everyday fits curated with neutral tones and premium
+                  fabrics.
+                </p>
+              </div>
+              <div class="chip">
+                Sort by <strong>&nbsp;Recommended</strong>
+              </div>
+            </div>
+            <div class="products">
+              <article class="product-card">
+                <img src="https://images.pexels.com/photos/6311639/pexels-photo-6311639.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Tee" />
+                <h3>Muted Graphic Tee</h3>
+                <div class="rating">★★★★☆ (4.4)</div>
+                <div class="price">$95</div>
+              </article>
+              <article class="product-card">
+                <img src="https://images.pexels.com/photos/2983464/pexels-photo-2983464.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Denim" />
+                <h3>Relaxed Fit Denim</h3>
+                <div class="rating">★★★★★ (4.9)</div>
+                <div class="price">$140</div>
+              </article>
+              <article class="product-card">
+                <img src="https://images.pexels.com/photos/6311635/pexels-photo-6311635.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Shorts" />
+                <h3>Canvas Utility Shorts</h3>
+                <div class="rating">★★★★☆ (4.2)</div>
+                <div class="price">$120</div>
+              </article>
+              <article class="product-card">
+                <img src="https://images.pexels.com/photos/6311675/pexels-photo-6311675.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Shirt" />
+                <h3>Open Collar Shirt</h3>
+                <div class="rating">★★★★☆ (4.5)</div>
+                <div class="price">$105</div>
+              </article>
+              <article class="product-card">
+                <img src="https://images.pexels.com/photos/7679859/pexels-photo-7679859.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Sweater" />
+                <h3>Rust Knit Sweater</h3>
+                <div class="rating">★★★★☆ (4.1)</div>
+                <div class="price">$125</div>
+              </article>
+              <article class="product-card">
+                <img src="https://images.pexels.com/photos/7679460/pexels-photo-7679460.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Jacket" />
+                <h3>Lightweight Layer Jacket</h3>
+                <div class="rating">★★★★★ (5.0)</div>
+                <div class="price">$190</div>
+              </article>
+            </div>
+            <div style="text-align: center; margin: 40px 0">
+              <button class="btn-secondary">Show more</button>
+            </div>
+          </section>
+        </section>
+
+        <section class="newsletter">
+          <h2>Stay up to date about our latest offers</h2>
+          <form>
+            <input type="email" placeholder="Enter your email" required />
+            <button type="submit">Subscribe</button>
+          </form>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
+
